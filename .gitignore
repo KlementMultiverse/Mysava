@@ -1,0 +1,39 @@
+# Environment variables and API keys
+.env
+*.key
+.env
+*.key
+__pycache__/
+*.pyc
+venv/
+*.wav
+*.mp3
+test.*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+
+# Docker
+.dockerignore
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+test.*
+temp.*
